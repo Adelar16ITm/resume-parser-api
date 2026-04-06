@@ -5,7 +5,7 @@
  * Returns a clean JSON schema with personal info, experience, education, skills, etc.
  */
 
-import Anthropic from "@anthropic-ai/sdk";
+import { Anthropic } from "@anthropic-ai/sdk";
 
 // ── Types ──
 
